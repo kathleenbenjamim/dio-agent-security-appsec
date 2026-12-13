@@ -97,12 +97,7 @@ Me explica o conceito de [ex: API, laço de repetição, herança].
 **🧭 Caminho AI Builder**
 
 ```
-Quero escolher meu próximo passo na Carreira AI Builder.
-- O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
-- Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
-- Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
-```
-
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa vulnerabilidades, ameaças e riscos em códigos, APIs, aplicações e ambientes autorizados. | "Quero analisar vulnerabilidades no meu projeto local, por onde começo?" |
 ---
 
 ## 🔄 Mantenha o DIO Agent atualizado
@@ -115,16 +110,23 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
+├── README.md
+├── AGENTS.md
+├── CLAUDE.md
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md
+│   └── knowledge/
+│       ├── dio-platform.md
+│       ├── learning-experiences.md
+│       └── security-basics.md
+├── skills/
+│   ├── vulnerability-analysis/
+│   │   ├── SKILL.md
+│   │   └── README.md
+│   └── ... outras skills existentes
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+    ├── glossary.md
+    └── youcom-mcp.md
 ```
 
 ---
